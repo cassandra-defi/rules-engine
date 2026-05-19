@@ -1,0 +1,41 @@
+{
+  "name": "@cassandra-defi/rules-engine",
+  "version": "0.1.0",
+  "description": "Deterministic risk rules for ERC-20 tokens on Base. Open-source rule engine powering Cassandra.",
+  "license": "MIT",
+  "homepage": "https://cassandradefi.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cassandra-defi/rules-engine.git"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ethers": "^6.16.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "defi",
+    "base",
+    "ethereum",
+    "risk",
+    "rugpull",
+    "honeypot",
+    "rules-engine"
+  ]
+}
